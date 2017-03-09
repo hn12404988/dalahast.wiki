@@ -3,7 +3,7 @@
 
 ### Image
 
-I built a image based on CentOS 7, and installed what dalahast need to has. You can find `Dockerfile` in this repository as well.
+I built a image based on CentOS 7, and installed what dalahast need to have. You can find `Dockerfile` in this repository as well.
 ```
 docker pull hn12404988/dalahast
 ```
