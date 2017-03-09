@@ -26,3 +26,25 @@ g++ --std=c++11 -lsqlite3 -o ip_and_port.o ip_and_port.cpp
   * `--add-port`   Add a port into Address List.
   * `--clear-port` Remove one or all port in Address List.
 * If you are not familiar with `Address List`, please refer to the [Abstraction Layer](https://www.youtube.com/watch?v=kjUw3OXX_gw) video.
+
+#### nodes.cpp
+
+* This file is in the `admin` folder. You can compile this file with command:
+```
+g++ --std=c++11 -lsqlite3 -o nodes.o nodes.cpp
+```
+* Use this file with following parameters:
+  * `--log`   *Optional* This parameter will log node information to sqlite database.
+  * Use one of these paramters:
+    * `--compile` Compile nodes with this command `g++ --std=c++11 -lsqlite3 name.o name.cpp`.
+    * `--start`   Start the nodes.
+    * `--stop`    Stop the nodes.
+    * `--reset`   Stop, compile, and start the nodes again.
+    * `--check`   Check the nodes running or not.
+  * `name`  *Optional*  Specify nodes or all nodes in default.
+* Some examples show how to use this file:
+  * `./nodes.o --log --compile` Compile all nodes, and log them.
+  * `./nodes.o --reset topology/init`  Stop, compile, and start `topology/init` node.
+
+
+### Step by Step
