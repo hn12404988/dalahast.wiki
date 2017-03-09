@@ -25,6 +25,7 @@ g++ --std=c++11 -lsqlite3 -o ip_and_port.o ip_and_port.cpp
   * `--list-port`  List all port in the Address List.
   * `--add-port`   Add a port into Address List.
   * `--clear-port` Remove one or all port in Address List.
+  * `--help`       Manual.
 * If you are not familiar with `Address List`, please refer to the [Abstraction Layer](https://www.youtube.com/watch?v=kjUw3OXX_gw) video.
 
 #### nodes.cpp
@@ -42,9 +43,19 @@ g++ --std=c++11 -lsqlite3 -o nodes.o nodes.cpp
     * `--reset`   Stop, compile, and start the nodes again.
     * `--check`   Check the nodes running or not.
   * `name`  *Optional*  Specify nodes or all nodes in default.
+  * `--help` Manual
 * Some examples show how to use this file:
   * `./nodes.o --log --compile` Compile all nodes, and log them.
   * `./nodes.o --reset topology/init`  Stop, compile, and start `topology/init` node.
 
 
 ### Step by Step
+
+Actually, it's pretty simple. There are only five steps, after you download dalahast.
+
+* Compile **Admin Tool** files above. (If you use dalahast image running on container, you can skip this step.)
+* `./init.o` and following the instructions.
+* If you need to modify **Address List**, then `./ip_and_port.o --help`
+* `./nodes.o --log --reset`.
+* Modify `error_log.html` and `topology.html` files in `html` folder. Let web socket connect to your web socket ip and port.
+* Done. Open your browser to check whether dalahast running well or not. 
