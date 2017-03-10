@@ -57,5 +57,9 @@ Actually, it's pretty simple. There are only five steps, after you download dala
 * `./init.o` and following the instructions.
 * If you need to modify **Address List**, then `./ip_and_port.o --help`
 * `./nodes.o --log --reset`.
+* Start your web server locate root at `html` folder. If you have `python` installed, you can use:
+```
+python -m SimpleHTTPServer <your-port>
+```
 * Modify `error_log.html` and `topology.html` files in `html` folder. Let web socket connect to your web socket ip and port.
-* Done. Open your browser to check whether dalahast running well or not. 
+* Done. Open your browser, and go to `http://your-ip:your-port/main.html` to check whether dalahast running well or not. 
