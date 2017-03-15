@@ -51,12 +51,13 @@ g++ --std=c++11 -lsqlite3 -o nodes.o nodes.cpp
 
 ### Step by Step
 
-Actually, it's pretty simple. There are only five steps, after you download dalahast.
+Actually, it's pretty simple. There are only six steps, after you download dalahast.
 
 * Compile **Admin Tool** files above. (If you use dalahast image running on container, you can skip this step.)
 * `./init.o` and following the instructions.
 * If you need to modify **Address List**, then `./ip_and_port.o --help`
-* `./nodes.o --log --reset`.
+* `./nodes.o --log --compile`.
+* `./nodes.o --start`
 * Start your web server locate root at `html` folder. If you have `python` installed, you can use:
 ```
 python -m SimpleHTTPServer <your-port>
