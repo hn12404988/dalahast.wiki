@@ -62,5 +62,5 @@ Actually, it's pretty simple. There are only six steps, after you download dalah
 ```
 python -m SimpleHTTPServer <your-port>
 ```
-* Modify `error_log.html` and `topology.html` files in `html` folder. Let web socket connect to your web socket ip and port.
+* Modify `main.html` file in `html` folder. Let web socket connect to your web socket ip and port.
 * Done. Open your browser, and go to `http://your-ip:your-port/main.html` to check whether dalahast running well or not. 
